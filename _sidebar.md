@@ -20,7 +20,7 @@
 - [Testrapport 4 - Iteration 5](https://gitlab.lnu.se/1dv613/student/aa227wr/project/-/wikis/Testning/Testrapport-4-Iteration-5)
 - [Testrapport 5 - Iteration 6](https://gitlab.lnu.se/1dv613/student/aa227wr/project/-/wikis/Testning/Testrapport-5---Iteration-6)
 - [Testrapport 6 - Iteration 7](https://gitlab.lnu.se/1dv613/student/aa227wr/project/-/wikis/Testning/Testrapport-6---Iteration-7)
-- Testrapport 7 - Iteration 8
+- [Testrapport 7 - Iteration 8](https://github.com/BackEndByAlex/Timelock/wiki/Testrapport-7---Iteration-8)
 
 #### Sprint Backlogs
 
