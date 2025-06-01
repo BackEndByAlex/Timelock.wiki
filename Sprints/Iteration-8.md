@@ -102,7 +102,7 @@
 :x:
 </td>
 <td>6</td>
-<td>6?</td>
+<td>6</td>
 </tr>
 <tr>
 <td align="center">
@@ -113,7 +113,7 @@
 </td>
 <td>Summa</td>
 <td>38</td>
-<td>54?</td>
+<td>54</td>
 </tr>
 <tr>
 <td align="center">
