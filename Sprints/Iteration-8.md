@@ -99,7 +99,7 @@
 </td>
 <td>
 
-:x:
+[:white_check_mark:](/Testning/Testrapport)
 </td>
 <td>6</td>
 <td>6</td>
