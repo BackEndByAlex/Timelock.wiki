@@ -24,15 +24,15 @@
 
 #### Sprint Backlogs
 
-- [Iteration 0](https://gitlab.lnu.se/1dv613/student/aa227wr/project/-/wikis/Sprints/Iteration-0)
-- [Iteration 1](https://gitlab.lnu.se/1dv613/student/aa227wr/project/-/wikis/Sprints/Iteration-1)
-- [Iteration 2](https://gitlab.lnu.se/1dv613/student/aa227wr/project/-/wikis/Sprints/Iteration-2)
-- [Iteration 3](https://gitlab.lnu.se/1dv613/student/aa227wr/project/-/wikis/Sprints/Iteration-3)
-- [Iteration 4](https://gitlab.lnu.se/1dv613/student/aa227wr/project/-/wikis/Sprints/Iteration-4)
-- [Iteration 5](https://gitlab.lnu.se/1dv613/student/aa227wr/project/-/wikis/Sprints/Iteration-5)
-- [Iteration 6](https://gitlab.lnu.se/1dv613/student/aa227wr/project/-/wikis/Sprints/Iteration-6)
-- [Iteration 7](https://gitlab.lnu.se/1dv613/student/aa227wr/project/-/wikis/Sprints/Iteration-7)
-- [Iteration 8](https://gitlab.lnu.se/1dv613/student/aa227wr/project/-/wikis/Sprints/Iteration-8)
+- [Iteration 0](https://github.com/BackEndByAlex/Timelock/wiki/Iteration-0)
+- [Iteration 1](https://github.com/BackEndByAlex/Timelock/wiki/Iteration-1)
+- [Iteration 2](https://github.com/BackEndByAlex/Timelock/wiki/Iteration-2)
+- [Iteration 3](https://github.com/BackEndByAlex/Timelock/wiki/Iteration-3)
+- [Iteration 4](https://github.com/BackEndByAlex/Timelock/wiki/Iteration-4)
+- [Iteration 5](https://github.com/BackEndByAlex/Timelock/wiki/Iteration-5)
+- [Iteration 6](https://github.com/BackEndByAlex/Timelock/wiki/Iteration-6)
+- [Iteration 7](https://github.com/BackEndByAlex/Timelock/wiki/Iteration-7)
+- [Iteration 8](https://github.com/BackEndByAlex/Timelock/wiki/Iteration-8)
 
 ### Applikationen
 
