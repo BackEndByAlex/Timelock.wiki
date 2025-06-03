@@ -20,7 +20,9 @@
 <td align="center">Quality assurance</td>
 <td>Complete QA (Quality assurance). Document any bugs found at this stage and fix</td>
 <td>
+
 [:white_check_mark:](/Testing/Test-report)
+
 </td>
 <td>16</td>
 <td>16</td>
@@ -29,7 +31,9 @@
 <td>Code refactor</td>
 <td>Start restructuring functions and folders for easier understanding auth-service password-service</td>
 <td>
+
 [:white_check_mark:](/Testing/Test-report)
+
 </td>
 <td>2</td>
 <td>4</td>
@@ -38,7 +42,9 @@
 <td align="center">New sprint backlog</td>
 <td>Iteration 8</td>
 <td>
+
 [:white_check_mark:](/Testing/Test-report)
+
 </td>
 <td>1</td>
 <td>1</td>
@@ -47,7 +53,9 @@
 <td align="center">Product backlog</td>
 <td>Continue</td>
 <td>
+
 [:white_check_mark:](/Testing/Test-report)
+
 </td>
 <td>1</td>
 <td>1</td>
@@ -56,7 +64,9 @@
 <td align="center">Test specification</td>
 <td>Complete</td>
 <td>
+
 [:white_check_mark:](/Testing/Test-report)
+
 </td>
 <td>1</td>
 <td>1</td>
@@ -65,7 +75,9 @@
 <td align="center">Create</td>
 <td>Test report 6 - Iteration 7</td>
 <td>
+
 [:white_check_mark:](/Testing/Test-report)
+
 </td>
 <td>1</td>
 <td>1</td>
@@ -74,7 +86,9 @@
 <td align="center">Risk list</td>
 <td>Complete</td>
 <td>
+
 [:white_check_mark:](/Testing/Test-report)
+
 </td>
 <td>1</td>
 <td>2</td>
@@ -83,7 +97,9 @@
 <td align="center">Architecture</td>
 <td>Complete</td>
 <td>
+
 [:white_check_mark:](/Testing/Test-report)
+
 </td>
 <td>2</td>
 <td>1</td>
@@ -92,7 +108,9 @@
 <td align="center">Standup</td>
 <td>Participate/Discuss</td>
 <td>
+
 [:white_check_mark:](/Testing/Test-report)
+
 </td>
 <td>2</td>
 <td>4</td>
@@ -105,7 +123,9 @@
 * Answer this week's examination questions
 </td>
 <td>
+
 [:white_check_mark:](/Testing/Test-report)
+
 </td>
 <td>6</td>
 <td>6</td>
@@ -114,7 +134,9 @@
 <td>Design</td>
 <td>Start, a well-developed design via Figma</td>
 <td>
+
 [:white_check_mark:](/Testing/Test-report)
+
 </td>
 <td>5</td>
 <td>5</td>
@@ -124,9 +146,9 @@
 </td>
 <td>
 </td>
-<td>**Sum**</td>
-<td>**38**</td>
-<td>**42**</td>
+<td>Sum</td>
+<td>38</td>
+<td>42</td>
 </tr>
 <tr>
 <td align="center">
@@ -140,10 +162,10 @@
 <tr>
 <td align="center">
 </td>
-<td>**Total time in project**</td>
+<td>Total time in project</td>
 <td>
 </td>
-<td>**306**</td>
-<td>**326**</td>
+<td>306</td>
+<td>326</td>
 </tr>
 </table>
