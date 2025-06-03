@@ -18,10 +18,15 @@
 <tr>
 <td align="center">To read during the week</td>
 <td>
-* [**Code of Honor Swedish Engineers**](https://www.sverigesingenjorer.se/om-forbundet/organisation/hederskodex/)
-* [**Engineering Ethics Wikipedia**](https://en.wikipedia.org/wiki/Engineering_ethics)
-* [**ACM Code of Ethics**](https://www.acm.org/code-of-ethics)
-* [**IEEE Code of Ethics**](https://www.ieee.org/about/corporate/governance/p7-8.html)
+
+[Code of Honor Swedish Engineers](https://www.sverigesingenjorer.se/om-forbundet/organisation/hederskodex/)
+
+[Engineering Ethics Wikipedia](https://en.wikipedia.org/wiki/Engineering_ethics)
+
+[ACM Code of Ethics](https://www.acm.org/code-of-ethics)
+
+[IEEE Code of Ethics](https://www.ieee.org/about/corporate/governance/p7-8.html)
+
 </td>
 <td>
 
@@ -34,7 +39,7 @@
 <tr>
 <td align="center">To read during the week</td>
 <td>
-* Prepare handover of the project. The application is prepared to go from a project in this course to a project outside the course.
+Prepare handover of the project. The application is prepared to go from a project in this course to a project outside the course.
 </td>
 <td>
 
@@ -58,7 +63,9 @@
 <tr>
 <td align="center">To watch during the week</td>
 <td>
-* [**YouTube - Why software developers go to jail**](https://www.youtube.com/watch?v=XcysNttn0WI)
+
+[YouTube - Why software developers go to jail](https://www.youtube.com/watch?v=XcysNttn0WI)
+
 </td>
 <td>
 
@@ -93,8 +100,8 @@
 <tr>
 <td align="center">Group work / Workshop</td>
 <td>
-* Plan for the group presentation next week
-* Answer this week's examination questions
+Plan for the group presentation next week
+Answer this week's examination questions
 </td>
 <td>
 
