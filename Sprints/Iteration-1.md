@@ -16,6 +16,6 @@
 | Standup | Participate/Discuss | [:white_check_mark:](/Testing/Test-report) | 2 | 2 |
 | Group work | Present, backlog, remaining, planning, prepare group presentation | [:white_check_mark:](/Testing/Test-report) | 5 | 5 |
 | Code structure | Create folders and files for each application frontend/backend | [:white_check_mark:](/Testing/Test-report) | 2 | 2 |
-|  |  | **Sum** | **40** | **39** |
+|  |  | Sum | 40 | 39 |
 |  | Time since previous iteration |  | 15 | 27 |
-|  | **Total time in project** |  | **55** | **66** |
+|  | Total time in project |  | 55 | 66 |
