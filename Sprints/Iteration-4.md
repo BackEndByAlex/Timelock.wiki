@@ -1,205 +1,205 @@
 ---
 title: Iteration-4
 ---
-**Sprint Backlog v3 – Reflektion**
+**Sprint Backlog v3 – Reflection**
 
-> Under v3 interation, fokuserade jag att implementera olika feachers bland annat att kunna logga in, registrerar sig själv komma åt en websida efter man är inloggat i mitt fall dashbaord. Vidare varje användare efter varje inlogning användaren får via mail en kod som gäller för 15. Under veckan implementerade jag några automatiska tester (fungerade lokalt), fortsatt utveckla arkitekturen för sidan och sist läst under veckan literaturen inför grupprojekten.
+> During v3 iteration, I focused on implementing various features including being able to log in, register yourself and access a website after logging in, in my case dashboard. Furthermore, each user after each login receives a code via email that is valid for 15 minutes. During the week I implemented some automatic tests (worked locally), continued developing the architecture for the site and finally read the literature during the week in preparation for group projects.
 
-[:white_check_mark:](/Testning/Testrapport)- klart
+[:white_check_mark:](/Testing/Test-report) - completed
 
-:x: - icke klart
+:x: - not completed
 
-#### Tidsrapport
+#### Time Report
 
 <table>
 <tr>
-<th align="center">Uppgift</th>
-<th>Krav</th>
-<th>Teststatus</th>
-<th>Skattad tid</th>
-<th>Verklig tid</th>
+<th align="center">Task</th>
+<th>Requirement</th>
+<th>Test Status</th>
+<th>Estimated Time</th>
+<th>Actual Time</th>
 </tr>
 <tr>
-<td align="center">Kapitel 15, 16 18</td>
+<td align="center">Chapters 15, 16 18</td>
 <td>
 
-* Kapitel 15, 16 18 [**kurslitteraturen**](https://coursepress.lnu.se/kurser/mjukvaruutvecklingsprojekt/studieguiden/litteratur). Arkitektur
+* Chapters 15, 16 18 [**course literature**](https://coursepress.lnu.se/kurser/mjukvaruutvecklingsprojekt/studieguiden/litteratur). Architecture
 </td>
 <td>
 
-[:white_check_mark:](/Testning/Testrapport)
+[:white_check_mark:](/Testing/Test-report)
 </td>
 <td>7</td>
 <td>9</td>
 </tr>
 <tr>
-<td align="center">Övning </td>
+<td align="center">Exercise</td>
 <td>
 
-* Övning [**Just-taskt-it docker-compose**](https://coursepress.lnu.se/kurser/mjukvaruutvecklingsprojekt/vecka5-drift/just-task-it-docker-compose)
+* Exercise [**Just-task-it docker-compose**](https://coursepress.lnu.se/kurser/mjukvaruutvecklingsprojekt/vecka5-drift/just-task-it-docker-compose)
 </td>
 <td>
 
-[:white_check_mark:](/Testning/Testrapport)
-</td>
-<td>2</td>
-<td>1</td>
-</tr>
-<tr>
-<td align="center">Övning</td>
-<td>
-
-* Övning [**Just-taskt-it production**](https://coursepress.lnu.se/kurser/mjukvaruutvecklingsprojekt/vecka5-drift/just-task-it-production)
-</td>
-<td>
-
-[:white_check_mark:](/Testning/Testrapport)
+[:white_check_mark:](/Testing/Test-report)
 </td>
 <td>2</td>
 <td>1</td>
 </tr>
 <tr>
-<td align="center">Driftsätta applikationen</td>
-<td>Driftsätta applikationen med hjälp av docker-compose</td>
+<td align="center">Exercise</td>
 <td>
 
-[:white_check_mark:](/Testning/Testrapport)
+* Exercise [**Just-task-it production**](https://coursepress.lnu.se/kurser/mjukvaruutvecklingsprojekt/vecka5-drift/just-task-it-production)
+</td>
+<td>
+
+[:white_check_mark:](/Testing/Test-report)
+</td>
+<td>2</td>
+<td>1</td>
+</tr>
+<tr>
+<td align="center">Deploy application</td>
+<td>Deploy the application using docker-compose</td>
+<td>
+
+[:white_check_mark:](/Testing/Test-report)
 </td>
 <td>5</td>
 <td>15</td>
 </tr>
 <tr>
-<td align="center">ny sprint backlog</td>
+<td align="center">New sprint backlog</td>
 <td>Iteration 5</td>
 <td>
 
-[:white_check_mark:](/Testning/Testrapport)
+[:white_check_mark:](/Testing/Test-report)
 </td>
 <td>1</td>
 <td>1</td>
 </tr>
 <tr>
-<td align="center">product backlog</td>
-<td>Kontinuera</td>
+<td align="center">Product backlog</td>
+<td>Continue</td>
 <td>
 
-[:white_check_mark:](/Testning/Testrapport)
+[:white_check_mark:](/Testing/Test-report)
 </td>
 <td>1</td>
 <td>1</td>
 </tr>
 <tr>
-<td align="center">testspecifikation</td>
-<td>Kontinuera</td>
+<td align="center">Test specification</td>
+<td>Continue</td>
 <td>
 
-[:white_check_mark:](/Testning/Testrapport)
+[:white_check_mark:](/Testing/Test-report)
 </td>
 <td>1</td>
 <td>1</td>
 </tr>
 <tr>
-<td align="center">Skapa</td>
-<td>Testrapport 3 - Iteration 4</td>
+<td align="center">Create</td>
+<td>Test report 3 - Iteration 4</td>
 <td>
 
-[:white_check_mark:](/Testning/Testrapport)
+[:white_check_mark:](/Testing/Test-report)
 </td>
 <td>2</td>
 <td>1</td>
 </tr>
 <tr>
-<td align="center">Risklist</td>
-<td>Updatera</td>
+<td align="center">Risk list</td>
+<td>Update</td>
 <td>
 
-[:white_check_mark:](/Testning/Testrapport)
+[:white_check_mark:](/Testing/Test-report)
 </td>
 <td>1</td>
 <td>1</td>
 </tr>
 <tr>
-<td align="center">Arkitestur</td>
-<td>Updatera</td>
+<td align="center">Architecture</td>
+<td>Update</td>
 <td>
 
-[:white_check_mark:](/Testning/Testrapport)
+[:white_check_mark:](/Testing/Test-report)
 </td>
 <td>1</td>
 <td>1</td>
 </tr>
 <tr>
-<td align="center">features</td>
+<td align="center">Features</td>
 <td>
 
-[Spara lösenord i användarens vault](https://gitlab.lnu.se/1dv613/student/aa227wr/project/-/issues/20 "Spara lösenord i användarens vault")
+[Save password in user's vault](https://gitlab.lnu.se/1dv613/student/aa227wr/project/-/issues/20 "Save password in user's vault")
 </td>
 <td>
 
-[:white_check_mark:](/Testning/Testrapport)
+[:white_check_mark:](/Testing/Test-report)
 </td>
 <td>3</td>
 <td>4</td>
 </tr>
 <tr>
-<td align="center">features</td>
+<td align="center">Features</td>
 <td>
 
-[Inputfält för e-postkodverifiering som postar användarens lösenord senare.](https://gitlab.lnu.se/1dv613/student/aa227wr/project/-/issues/21 "Inputfält för e-postkodverifiering")
+[Input field for email code verification that posts user's password later.](https://gitlab.lnu.se/1dv613/student/aa227wr/project/-/issues/21 "Input field for email code verification")
 </td>
 <td>
 
-[:white_check_mark:](/Testning/Testrapport)
+[:white_check_mark:](/Testing/Test-report)
 </td>
 <td>3</td>
 <td>2</td>
 </tr>
 <tr>
-<td align="center">features</td>
+<td align="center">Features</td>
 <td>
 
-[Automatisk utloggning when session key is expired](https://gitlab.lnu.se/1dv613/student/aa227wr/project/-/issues/22 "Automatisk utloggning vid inaktivitet")
+[Automatic logout when session key is expired](https://gitlab.lnu.se/1dv613/student/aa227wr/project/-/issues/22 "Automatic logout on inactivity")
 </td>
 <td>
 
-[:white_check_mark:](/Testning/Testrapport)
+[:white_check_mark:](/Testing/Test-report)
 </td>
 <td>2</td>
 <td>3</td>
 </tr>
 <tr>
-<td align="center">Automatiska Tester</td>
-<td>Vidare implementera nya automatiska tester</td>
+<td align="center">Automated Tests</td>
+<td>Continue implementing new automated tests</td>
 <td>
 
 :x:-
 
-iteration 5 fokus
+iteration 5 focus
 </td>
 <td>3</td>
 <td>0</td>
 </tr>
 <tr>
 <td align="center">Standup</td>
-<td>Delta/Diskutera (Presentera!) Onsdag!</td>
+<td>Participate/Discuss (Present!) Wednesday!</td>
 <td>
 
-[:white_check_mark:](/Testning/Testrapport)
+[:white_check_mark:](/Testing/Test-report)
 </td>
 <td>2</td>
 <td>2</td>
 </tr>
 <tr>
-<td>Grupparbete Presentera</td>
+<td>Group work Present</td>
 <td>
 
-* Demonstrera en **levererad** och testad applikation till varandra
-* Planera för grupppresentationen kommande vecka
-* Besvara veckans examinationsfrågor
+* Demonstrate a **delivered** and tested application to each other
+* Plan for the group presentation next week
+* Answer this week's examination questions
 </td>
 <td>
 
-[:white_check_mark:](/Testning/Testrapport)
+[:white_check_mark:](/Testing/Test-report)
 </td>
 <td>6</td>
 <td>6</td>
@@ -211,15 +211,15 @@ iteration 5 fokus
 <td>
 
 </td>
-<td>Summa</td>
-<td>42</td>
-<td>49</td>
+<td>**Sum**</td>
+<td>**42**</td>
+<td>**49**</td>
 </tr>
 <tr>
 <td align="center">
 
 </td>
-<td>Tid sedan föregående iteration</td>
+<td>Time since previous iteration</td>
 <td>
 
 </td>
@@ -230,12 +230,11 @@ iteration 5 fokus
 <td align="center">
 
 </td>
-<td>Tid totalt i projektet</td>
+<td>**Total time in project**</td>
 <td>
 
 </td>
-<td>181</td>
-<td>200</td>
+<td>**181**</td>
+<td>**200**</td>
 </tr>
 </table>
-
