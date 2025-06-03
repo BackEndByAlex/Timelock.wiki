@@ -1,28 +1,25 @@
-**Sprint Backlog v1 – Reflektion**
+**Sprint Backlog v1 – Reflection**
+> During this sprint I did much more than just coding. I read about requirements, testing and how to work agile. I set up all three applications (auth, password and frontend), installed important packages and created a good structure for each part. It was a bit tricky to get everything to talk to each other. I also worked with the vision, risk list, backlog. It became more work than I thought.
 
-> Under den här sprinten gjorde jag mycket mer än bara att koda. Jag läste om krav, testning och hur man jobbar agilt. Jag satte upp alla tre applikationer (auth, password och frontend), installerade viktiga paket och gjorde en bra struktur för varje del. Det var lite klurigt att få allt att prata med varandra. Jag jobbade också med visionen, risklista, backlog. Det blev mer jobb än jag trodde.
+[:white_check_mark:](/Testing/Test-report) - completed
 
-[:white_check_mark:](/Testning/Testrapport)- klart
+:x: - not completed
 
-:x: - icke klart
-
-#### Tidsrapport
-
-| Uppgift | Krav | Teststatus | Skattad tid | Verklig tid |
-|:-------:|------|------------|-------------|-------------|
-| Kapitel 5,6,7 | Design och Modellering läsa | [:white_check_mark:](/Testning/Testrapport) | 11 | 6 |
-| product backlog | Jobba vidare med att fylla på | [:white_check_mark:](/Testning/Testrapport) | 2 | 2 |
-|  jobba bort tidigare risker | Relaterad risk: [Olika risker](../dokument/risklista) | [:white_check_mark:](/Testning/Testrapport) | 1 | 1 |
-| Börjar implementation | Kod Struktur, implementera en vy | [:white_check_mark:](/Testning/Testrapport) | 10 | 10 |
-| Utforma en **testplan** |  ska applikationen testas; testverktyg, testramverk o.s.v. | [:white_check_mark:](/Testning/Testrapport) | 1 | 1 |
-| ny sprint backlog, Testraport 2 | vecka 3 | [:white_check_mark:](/Testning/Testrapport) | 1 | 1 |
-| Att arbeta i projekt | Video inspelning kolla | [:white_check_mark:](/Testning/Testrapport) | 2 | 2 |
-| Introduktion till containers | Plugga in/ jämför med tidigare kunskaper | [:white_check_mark:](/Testning/Testrapport) | 2 | 1 |
-| JTI - Docker | Plugga in | [:white_check_mark:](/Testning/Testrapport) | 2 | 2 |
-| Introduktion till mjukvaruarkitektur | Plugga in | [:white_check_mark:](/Testning/Testrapport) | 2 | 2 |
-| Standup | Delta/Diskutera | [:white_check_mark:](/Testning/Testrapport) | 2 | 2 |
-| Grupparbete | Presentera, backlog, kvar, planering, förbereda grupppresentation, | [:white_check_mark:](/Testning/Testrapport) | 6 | 6 |
-|  |  | Summa | 42 | 36 |
-|  | Tid sedan föregående iteration |  | 55 | 66 |
-|  | Tid totalt i projektet |  | 97 | 102 |
-
+#### Time Report
+| Task | Requirement | Test Status | Estimated Time | Actual Time |
+|:----:|-------------|-------------|----------------|-------------|
+| Chapters 5,6,7 | Design and Modeling read | [:white_check_mark:](/Testing/Test-report) | 11 | 6 |
+| Product backlog | Continue working to fill out | [:white_check_mark:](/Testing/Test-report) | 2 | 2 |
+| Work away previous risks | Related risk: [Various risks](../documents/risk-list) | [:white_check_mark:](/Testing/Test-report) | 1 | 1 |
+| Start implementation | Code Structure, implement a view | [:white_check_mark:](/Testing/Test-report) | 10 | 10 |
+| Design a **test plan** | how the application should be tested; test tools, test frameworks etc. | [:white_check_mark:](/Testing/Test-report) | 1 | 1 |
+| New sprint backlog, Test report 2 | week 3 | [:white_check_mark:](/Testing/Test-report) | 1 | 1 |
+| Working in projects | Video recording check | [:white_check_mark:](/Testing/Test-report) | 2 | 2 |
+| Introduction to containers | Study/compare with previous knowledge | [:white_check_mark:](/Testing/Test-report) | 2 | 1 |
+| JTI - Docker | Study | [:white_check_mark:](/Testing/Test-report) | 2 | 2 |
+| Introduction to software architecture | Study | [:white_check_mark:](/Testing/Test-report) | 2 | 2 |
+| Standup | Participate/Discuss | [:white_check_mark:](/Testing/Test-report) | 2 | 2 |
+| Group work | Present, backlog, remaining, planning, prepare group presentation | [:white_check_mark:](/Testing/Test-report) | 6 | 6 |
+|  |  | **Sum** | **42** | **36** |
+|  | Time since previous iteration |  | 55 | 66 |
+|  | **Total time in project** |  | **97** | **102** |
