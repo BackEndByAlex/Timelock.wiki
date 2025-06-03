@@ -1,4 +1,4 @@
-**Sprint Backlog v4 – Reflection**
+**Sprint Backlog v6 – Reflection**
 > During the latest sprint, I have updated the verification code flow so that the user now receives a one-time code that is valid for 15 minutes, instead of a new code being generated at each login. I have also refactored the project by dividing all logic into small, well-defined modules: each function has its own file, and related functions are grouped in common folders. The same structure has been introduced in `services` for all API calls as well as separated function files where auth and password API are in different folders. Routing has been reorganized so that each function category—for example authentication, password management and feedback—has its own router file, and these are now collected in a main router (`pageRoutes.js`). Finally, I have integrated test automation in the CI pipeline, with 4–7 unit and integration tests per microservice.
 >
 > Also during the week I have created the week's post iteration, updated product backlog, test specification, risk list, architecture and finally participated in standup and group work.
