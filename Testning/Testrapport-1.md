@@ -1,7 +1,7 @@
 ---
-title: 'Testrapport 1 - Iteration 2 '
+title: Testrapport 1 - Iteration 2
 ---
-## Test Report (påbörjad)
+## Test Report
 
 ### **Test Traceability Matrix**
 
