@@ -6,7 +6,6 @@
 
 - [Projektvision](https://github.com/BackEndByAlex/Timelock/wiki/Projektvision)
 - [Arkitektur och systemdesgin](https://github.com/BackEndByAlex/Timelock/wiki/Arkitektur)
-- [Kravspecifikation](https://github.com/BackEndByAlex/Timelock/wiki/Kravspecifikation)
 - [Projektplan](https://github.com/BackEndByAlex/Timelock/wiki/Projektplan)
 - [Risklista](https://github.com/BackEndByAlex/Timelock/wiki/Risklista)
 - [Ordlista](https://github.com/BackEndByAlex/Timelock/wiki/Ordlista)
