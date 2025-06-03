@@ -1,141 +1,134 @@
-**Sprint Backlog v4 – Reflektion**
-
-> Under föregående Sprint har jag börjat fint slipat min kod Slutför QA (Quality assurance). Började med en kod refactor sortera om min kod. Vidare färdigställa via delar av dokumentationen och sist påbörjade skapa en nytt och mer modern design som är tänkt att implementeras i vidare updateringar efter vecka 10.
+**Sprint Backlog v4 – Reflection**
+> During the previous Sprint I have started finely polishing my code Complete QA (Quality assurance). Started with a code refactor sorting my code. Furthermore, complete various parts of the documentation and finally started creating a new and more modern design that is intended to be implemented in further updates after week 10.
 >
-> Under veckan har jag även deltagit grupparbetet och standup.
+> During the week I have also participated in group work and standup.
 
-[:white_check_mark:](/Testning/Testrapport)- klart
+[:white_check_mark:](/Testing/Test-report) - completed
+:x: - not completed
 
-:x: - icke klart
-
-#### Tidsrapport
-
+#### Time Report
 <table>
 <tr>
-<th align="center">Uppgift</th>
-<th>Krav</th>
-<th>Teststatus</th>
-<th>Skattad tid</th>
-<th>Verklig tid</th>
+<th align="center">Task</th>
+<th>Requirement</th>
+<th>Test Status</th>
+<th>Estimated Time</th>
+<th>Actual Time</th>
 </tr>
 <tr>
-<td align="center">Att läsa under veckan</td>
+<td align="center">To read during the week</td>
 <td>
-
-* [**Hederskodex Sveriges Ingenjörer**](https://www.sverigesingenjorer.se/om-forbundet/organisation/hederskodex/)
+* [**Code of Honor Swedish Engineers**](https://www.sverigesingenjorer.se/om-forbundet/organisation/hederskodex/)
 * [**Engineering Ethics Wikipedia**](https://en.wikipedia.org/wiki/Engineering_ethics)
 * [**ACM Code of Ethics**](https://www.acm.org/code-of-ethics)
 * [**IEEE Code of Ethics**](https://www.ieee.org/about/corporate/governance/p7-8.html)
 </td>
 <td>
 
-[:white_check_mark:](/Testning/Testrapport)
+[:white_check_mark:](/Testing/Test-report)
+
 </td>
 <td>4</td>
 <td>3</td>
 </tr>
 <tr>
-<td align="center">Att läsa under veckan</td>
+<td align="center">To read during the week</td>
 <td>
-
-* Förbered överlämning av projektet. Applikationen förbereds för att gå från ett projekt i denna kurs till ett projekt utanför kursen.
+* Prepare handover of the project. The application is prepared to go from a project in this course to a project outside the course.
 </td>
 <td>
 
-[:white_check_mark:](/Testning/Testrapport)
+[:white_check_mark:](/Testing/Test-report)
+
 </td>
 <td>3</td>
 <td>3</td>
 </tr>
 <tr>
-<td align="center">Överlämning av projektet</td>
-<td>alternativ 1 – Offentlig kod och kravhantering, egen driftsättning och statusrapport</td>
+<td align="center">Project handover</td>
+<td>Option 1 – Public code and requirements management, own deployment and status report</td>
 <td>
 
-[:white_check_mark:](/Testning/Testrapport)
+[:white_check_mark:](/Testing/Test-report)
+
 </td>
 <td>15</td>
 <td>32</td>
 </tr>
 <tr>
-<td align="center">Att titta på under veckan</td>
+<td align="center">To watch during the week</td>
 <td>
-
 * [**YouTube - Why software developers go to jail**](https://www.youtube.com/watch?v=XcysNttn0WI)
 </td>
 <td>
 
-[:white_check_mark:](/Testning/Testrapport)
+[:white_check_mark:](/Testing/Test-report)
+
 </td>
 <td>1</td>
 <td>1</td>
 </tr>
 <tr>
 <td align="center">Design</td>
-<td>Klara designen för att vissa det på presentationen.</td>
+<td>Finish the design to show it at the presentation.</td>
 <td>
 
-[:white_check_mark:](/Testning/Testrapport)
+[:white_check_mark:](/Testing/Test-report)
+
 </td>
 <td>7</td>
 <td>8</td>
 </tr>
 <tr>
 <td align="center">Standup</td>
-<td>Delta och Presentera (Jag och Filip)</td>
+<td>Participate and Present (Me and Filip)</td>
 <td>
 
-[:white_check_mark:](/Testning/Testrapport)
+[:white_check_mark:](/Testing/Test-report)
+
 </td>
 <td>2</td>
 <td>1</td>
 </tr>
 <tr>
-<td align="center">Grupparbete / Workshop</td>
+<td align="center">Group work / Workshop</td>
 <td>
-
-* Planera för gruppresentationen kommande vecka
-* Besvara veckans examinationsfrågor
+* Plan for the group presentation next week
+* Answer this week's examination questions
 </td>
 <td>
 
-[:white_check_mark:](/Testning/Testrapport)
+[:white_check_mark:](/Testing/Test-report)
+
 </td>
 <td>6</td>
 <td>6</td>
 </tr>
 <tr>
 <td align="center">
-
 </td>
 <td>
-
 </td>
-<td>Summa</td>
+<td>Sum</td>
 <td>38</td>
 <td>54</td>
 </tr>
 <tr>
 <td align="center">
-
 </td>
-<td>Tid sedan föregående iteration</td>
+<td>Time since previous iteration</td>
 <td>
-
 </td>
 <td>306</td>
 <td>326</td>
 </tr>
 <tr>
 <td align="center">
-
 </td>
-<td>Tid totalt i projektet</td>
+<td>Total time in project</td>
 <td>
-
 </td>
 <td>344</td>
 <td>380</td>
 </tr>
 </table>
-
