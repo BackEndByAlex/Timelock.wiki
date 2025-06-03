@@ -1,5 +1,3 @@
-**Sprint backlog w4** **Analysis of previous iteration.** You can now make posts in the blog and the text in these can be formatted. However, it took a little longer than expected (especially the validation) and therefore the functionality for likes has been moved forward to this week. Also had some problems getting the delivery to work to the production environment, but it turned out to be a database password that was wrong, so I will now implement an environment variable on the production server and on the local server.
-
 [:white_check_mark:](/Testing/Test-report) - completed
 
 #### Time Report
