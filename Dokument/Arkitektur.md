@@ -8,55 +8,55 @@
 
 Index Page Design:
 
-![20250410_1405_Minimalist Password Protection_remix_01jrfsbz3deebt95wqa5x76b7y.png](uploads/55e03b1bd784a1e3fa1ab6bde072edce/20250410_1405_Minimalist_Password_Protection_remix_01jrfsbz3deebt95wqa5x76b7y.png){width="421" height="280"}
+![20250410_1405_Minimalist Password Protection_remix_01jrfsbz3deebt95wqa5x76b7y.png](uploads/55e03b1bd784a1e3fa1ab6bde072edce/20250410_1405_Minimalist_Password_Protection_remix_01jrfsbz3deebt95wqa5x76b7y.png)
 
 Dashboard Page Design:
 
-![20250410_1421_Modern Password Manager Interface_remix_01jrft95ypf2v9svq4vr0kefaq (1).png](uploads/10e00888bed16736611a25a8fe29012c/20250410_1421_Modern_Password_Manager_Interface_remix_01jrft95ypf2v9svq4vr0kefaq__1_.png){width="495" height="743"}
+![20250410_1421_Modern Password Manager Interface_remix_01jrft95ypf2v9svq4vr0kefaq (1).png](uploads/10e00888bed16736611a25a8fe29012c/20250410_1421_Modern_Password_Manager_Interface_remix_01jrft95ypf2v9svq4vr0kefaq__1_.png)
 
 TimeLock Architecture:
 
-![image.png](uploads/3867eed5493ae9d0bf0c7a9c5314bc13/image.png){width="626" height="417"}
+![image.png](uploads/3867eed5493ae9d0bf0c7a9c5314bc13/image.png)
 
 Theoretical Sequence Diagram:
 
-![image.png](uploads/67ba05bb9355b46dd856c75e690524c7/image.png){width="613" height="410"}
+![image.png](uploads/67ba05bb9355b46dd856c75e690524c7/image.png)
 
 [**Iteration 2 Implementation Design:**](https://github.com/BackEndByAlex/Timelock/wiki/Iteration-2)
 
 Index Page:
 
-![image.png](uploads/4c7d37728795241edc5be355b68ecc9d/image.png){width="612" height="301"}
+![image.png](uploads/4c7d37728795241edc5be355b68ecc9d/image.png)
 
 Login Page:
 
-![image.png](uploads/b61a3cdd1c488a21322b29a9cf6bf1ce/image.png){width="673" height="414"}
+![image.png](uploads/b61a3cdd1c488a21322b29a9cf6bf1ce/image.png)
 
 Register Page:
 
-![image.png](uploads/35f97377bd0100c0460a5cc8e4eea9cd/image.png){width="739" height="343"}
+![image.png](uploads/35f97377bd0100c0460a5cc8e4eea9cd/image.png)
 
 Theoretical Sequence Diagram for Password Retrieval for Users:
 
-![image.png](uploads/ff29485d5fea36acd6d0c965397e3d07/image.png){width="677" height="356"}
+![image.png](uploads/ff29485d5fea36acd6d0c965397e3d07/image.png)
 
 [**Iteration 3 Design Development (Tuesday):**](https://github.com/BackEndByAlex/Timelock/wiki/Iteration-3)
 
 Index Page:
 
-![image.png](uploads/4215fd96d5f41db3850c89b709f86577/image.png){width="797" height="311"}
+![image.png](uploads/4215fd96d5f41db3850c89b709f86577/image.png)
 
 Login Page:
 
-![image.png](uploads/419ab67211b9adf50386845e91cba501/image.png){width="815" height="316"}
+![image.png](uploads/419ab67211b9adf50386845e91cba501/image.png)
 
 Register Page:
 
-![image.png](uploads/cf201c9a2804ea28d0e0dd9f14fc7971/image.png){width="827" height="320"}
+![image.png](uploads/cf201c9a2804ea28d0e0dd9f14fc7971/image.png)
 
 Dashboard Page:
 
-![image.png](uploads/c257d88f1b077b4d41ddbecd73fae5f2/image.png){width="832" height="322"}
+![image.png](uploads/c257d88f1b077b4d41ddbecd73fae5f2/image.png)
 
 [Iteration 3 (Wednesday) Design Update:](https://github.com/BackEndByAlex/Timelock/wiki/Iteration-3)
 
@@ -98,7 +98,7 @@ Register Page Design Update:
 
 Dashboard Design Update:
 
-![image.png](uploads/543cbdf80cd155b26fa16ebe2b17b2a3/image.png){width="672" height="359"}
+![image.png](uploads/543cbdf80cd155b26fa16ebe2b17b2a3/image.png)
 
 [Iteration-5:](https://github.com/BackEndByAlex/Timelock/wiki/Iteration-5) (Wednesday)
 
@@ -132,7 +132,7 @@ Reset-Password View Design:
 
 [Iteration 7](https://github.com/BackEndByAlex/Timelock/wiki/Iteration-7) - Footer Design Update:
 
-![image.png](uploads/84f5e1480b3fd9e99896734393625add/image.png){width="967" height="46"}
+![image.png](uploads/84f5e1480b3fd9e99896734393625add/image.png)
 
 [Iteration 8](https://github.com/BackEndByAlex/Timelock/wiki/Iteration-8) - After Week 10 Design Update:
 
