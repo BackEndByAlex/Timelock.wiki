@@ -1,45 +1,36 @@
-# Timelock - Säker Lösenordshantering
-
-_Ett lösenordshanteringssystem byggt med mikroservice-arkitektur_
-
+# Timelock - Secure Password Management
+*A password management system built with microservice architecture*
 ![image.png](uploads/674c640947e5f54c94dd0c8c05c08e8d/image.png)
 
-## Projektöversikt
-
-Timelock är ett fullständigt lösenordshanteringssystem utvecklat som ett demonstrationsprojekt för moderna webbutvecklingstekniker. Systemet består av tre mikroservices som tillsammans skapar en säker och användarvänlig plattform för lösenordshantering.
+## Project Overview
+Timelock is a complete password management system developed as a demonstration project for modern web development techniques. The system consists of three microservices that together create a secure and user-friendly platform for password management.
 
 ### 🌐 Live Demo
-
 **https://timelock.se**
-
-Prova applikationen direkt! Registrera ett konto eller logga in med Google för att utforska alla funktioner.
-
----
-
-## Vad är Timelock?
-
-Timelock löser problemet med att säkert hantera och lagra lösenord genom att erbjuda:
-
-* **Säker lösenordslagring** med kryptering
-* **Automatisk lösenordsgenerering** för starka, unika lösenord
-* **Google OAuth2-integration** för smidig inloggning
-* **Lösenordshistorik** för att spåra ändringar
-* **E-postverifiering** för säkra operationer
+Try the application directly! Register an account or log in with Google to explore all features.
 
 ---
 
-## Systemarkitektur
-
-![image.png](uploads/fc77f643bcdfc0b39a91002f99526121/image.png)
+## What is Timelock?
+Timelock solves the problem of securely managing and storing passwords by offering:
+* **Secure password storage** with encryption
+* **Automatic password generation** for strong, unique passwords
+* **Google OAuth2 integration** for smooth login
+* **Password history** to track changes
+* **Email verification** for secure operations
 
 ---
 
-## Teknisk Stack
+## System Architecture
+[image.png](uploads/fc77f643bcdfc0b39a91002f99526121/image.png)
 
+---
+
+## Technology Stack
 * **Backend:** Node.js, Express.js
-* **Frontend:** EJS-mallar, HTML5, CSS3, JavaScript
-* **Databas:** MongoDB med Mongoose
-* **Autentisering:** JWT, Google OAuth2, bcrypt
-* **Säkerhet:** CSRF-skydd, hastighetsbegränsning
+* **Frontend:** EJS templates, HTML5, CSS3, JavaScript
+* **Database:** MongoDB with Mongoose
+* **Authentication:** JWT, Google OAuth2, bcrypt
+* **Security:** CSRF protection, rate limiting
 * **Deployment:** Docker, nginx, ubuntu server, hostup
-* **Tester:** Vitest för enhetstester
+* **Testing:** Vitest for unit testing
