@@ -9,7 +9,7 @@
 - [Kravspecifikation](Dokument/Kravspecifikation)
 - [Projektplan](/Dokument/Projektplan)
 - [Risklista](/Dokument/Risklista)
-- [Ordlista](/Dokument/Ordlista) (frivillig)
+- [Ordlista](/Dokument/Ordlista)
 
 #### Testning
 
