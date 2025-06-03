@@ -215,9 +215,9 @@ generate password not implemented
 <td>
 
 </td>
-<td>**Sum**</td>
-<td>**42**</td>
-<td>**49**</td>
+<td>Sum</td>
+<td>42</td>
+<td>49</td>
 </tr>
 <tr>
 <td align="center">
@@ -238,7 +238,7 @@ generate password not implemented
 <td>
 
 </td>
-<td>**139**</td>
-<td>**151**</td>
+<td>139</td>
+<td>151</td>
 </tr>
 </table>
