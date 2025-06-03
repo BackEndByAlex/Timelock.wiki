@@ -211,9 +211,9 @@ iteration 5 focus
 <td>
 
 </td>
-<td>**Sum**</td>
-<td>**42**</td>
-<td>**49**</td>
+<td>Sum</td>
+<td>42</td>
+<td>49</td>
 </tr>
 <tr>
 <td align="center">
@@ -230,11 +230,11 @@ iteration 5 focus
 <td align="center">
 
 </td>
-<td>**Total time in project**</td>
+<td>Total time in project</td>
 <td>
 
 </td>
-<td>**181**</td>
-<td>**200**</td>
+<td>181</td>
+<td>200</td>
 </tr>
 </table>
