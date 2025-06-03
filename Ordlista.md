@@ -1,106 +1,106 @@
-## Ordlista för Timelock-projektet
+## Glossary for the Timelock Project
 
 **API (Application Programming Interface)**\
-Gränssnitt som definierar hur olika mjukvarukomponenter kommunicerar med varandra. I Timelock används RESTful API:er för kommunikation mellan frontend och backend-services.
+Interface that defines how different software components communicate with each other. Timelock uses RESTful APIs for communication between frontend and backend services.
 
 **Auth-service**\
-Mikroservice i Timelock som hanterar användarautentisering, registrering, inloggning, lösenordsåterställning och feedback-funktionalitet.
+Microservice in Timelock that handles user authentication, registration, login, password reset, and feedback functionality.
 
-**Autentisering**\
-Process för att verifiera en användares identitet, vanligtvis genom användarnamn och lösenord eller andra säkra metoder som OAuth2.
+**Authentication**\
+Process for verifying a user's identity, usually through username and password or other secure methods like OAuth2.
 
-**Auktorisering**\
-Process som avgör vilka resurser eller funktioner en autentiserad användare har tillgång till.
+**Authorization**\
+Process that determines which resources or functions an authenticated user has access to.
 
 **Backend**\
-Serverdelen av applikationen som hanterar affärslogik, databearbetning och kommunikation med databaser. I Timelock består backend av auth-service och password-service.
+Server side of the application that handles business logic, data processing, and communication with databases. In Timelock, the backend consists of auth-service and password-service.
 
 **CORS (Cross-Origin Resource Sharing)**\
-Säkerhetsmekanism som tillåter webbapplikationer att göra förfrågningar till andra domäner än den som serverar webbsidan.
+Security mechanism that allows web applications to make requests to domains other than the one serving the web page.
 
 **CSRF (Cross-Site Request Forgery)**\
-Säkerhetsattack där en användare lurats att utföra oönskade handlingar på en webbapplikation där de är autentiserade. Skyddas mot med CSRF-tokens.
+Security attack where a user is tricked into performing unwanted actions on a web application where they are authenticated. Protected against with CSRF tokens.
 
 **Controller**\
-Komponent som hanterar HTTP-förfrågningar och svar, samt koordinerar mellan routes och services i **MVC-arkitekturen**.
+Component that handles HTTP requests and responses, and coordinates between routes and services in **MVC architecture**.
 
-**Databas**\
-System för lagring och organisering av data. Timelock använder MongoDB för flexibel dokumentlagring.
+**Database**\
+System for storing and organizing data. Timelock uses MongoDB for flexible document storage.
 
 **Deployment**\
-Process för att distribuera och installera applikationen i produktionsmiljö, genom Docker-containers.
+Process for distributing and installing the application in production environment, through Docker containers.
 
 **Endpoint**\
-Specifik URL och HTTP-metod som definierar en tillgänglig API-operation, t.ex. `POST /api/v1/auth/login`.
+Specific URL and HTTP method that defines an available API operation, e.g., `POST /api/v1/auth/login`.
 
 **Express.js**\
-Minimalistiskt webbramverk för Node.js som används för att bygga webbapplikationer och API:er.
+Minimalist web framework for Node.js used to build web applications and APIs.
 
 **Frontend**\
-Klientdelen av applikationen som användaren interagerar med, innehåller användargränssnitt och presentationslogik.
+Client side of the application that the user interacts with, contains user interface and presentation logic.
 
 **Frontend-app**\
-Mikroservice i Timelock som hanterar användargrässnittet, vyer och klientlogik för hela systemet.
+Microservice in Timelock that handles the user interface, views, and client logic for the entire system.
 
 **Hash**\
-Envägs kryptografisk funktion som omvandlar data till en fast längd sträng, används för säker lösenordslagring.
+One-way cryptographic function that transforms data into a fixed-length string, used for secure password storage.
 
 **HTTP (HyperText Transfer Protocol)**\
-Protokoll för kommunikation mellan webbklienter och servrar, grundläggande för webb-API:er.
+Protocol for communication between web clients and servers, fundamental for web APIs.
 
 **JWT (JSON Web Token)**\
-Öppen standard för säker överföring av information mellan parter som JSON-objekt, används för autentisering i Timelock.
+Open standard for secure transfer of information between parties as JSON objects, used for authentication in Timelock.
 
-**Lösenordshistorik**\
-Funktionalitet som sparar tidigare versioner av lösenord för att spåra ändringar och möjliggöra återställning.
+**Password History**\
+Functionality that saves previous versions of passwords to track changes and enable recovery.
 
 **Middleware**\
-Mjukvara som fungerar som mellanled mellan olika systemkomponenter, i Express.js funktioner som körs mellan request och response.
+Software that acts as an intermediary between different system components, in Express.js functions that run between request and response.
 
-**Mikroservice**\
-Arkitekturmönster där applikationen delas upp i små, oberoende services som kommunicerar via API:er.
+**Microservice**\
+Architecture pattern where the application is divided into small, independent services that communicate via APIs.
 
 **MongoDB**\
-NoSQL-databas som lagrar data som dokument i JSON-liknande format, används i alla Timelock-services.
+NoSQL database that stores data as documents in JSON-like format, used in all Timelock services.
 
 **Mongoose**\
-Object Document Mapper (ODM) för MongoDB och Node.js som förenklar databasoperationer.
+Object Document Mapper (ODM) for MongoDB and Node.js that simplifies database operations.
 
 **Node.js**\
-JavaScript-runtime som möjliggör server-side JavaScript-utveckling, används för alla backend-services i Timelock.
+JavaScript runtime that enables server-side JavaScript development, used for all backend services in Timelock.
 
 **OAuth2**\
-Öppen standard för auktorisering som möjliggör säker tredjepartsautentisering, t.ex. Google-inloggning.
+Open standard for authorization that enables secure third-party authentication, e.g., Google login.
 
 **Password-service**\
-Mikroservice i Timelock som hanterar säker lagring, kryptering och hantering av användarnas lösenord.
+Microservice in Timelock that handles secure storage, encryption, and management of users' passwords.
 
 **REST (Representational State Transfer)**\
-Arkitekturstil för webbtjänster som använder HTTP-metoder för CRUD-operationer på resurser.
+Architecture style for web services that uses HTTP methods for CRUD operations on resources.
 
 **Route**\
-Definition av hur applikationen svarar på specifika client-requests till en viss endpoint.
+Definition of how the application responds to specific client requests to a certain endpoint.
 
 **Salt**\
-Slumpmässig data som läggs till lösenord innan hashning för att förhindra rainbow table-attacker.
+Random data added to passwords before hashing to prevent rainbow table attacks.
 
 **Service**\
-Komponent som innehåller API-logik och hanterar kommunikation med externa system eller databaser, Timelock använder det för att komunisera med auth-service och password-service
+Component that contains API logic and handles communication with external systems or databases, Timelock uses it to communicate with auth-service and password-service.
 
 **Session**\
-Temporary lagring av användardata på servern mellan HTTP-requests för att upprätthålla användarstatus.
+Temporary storage of user data on the server between HTTP requests to maintain user state.
 
 **Token**\
-Säker sträng som representerar användarens autentisering och auktorisering, används för API-åtkomst.
+Secure string that represents the user's authentication and authorization, used for API access.
 
 **Timelock**\
-Projektnamnet för hela systemet - en lösenordshanteringsapplikation byggd med mikroservice-arkitektur.
+Project name for the entire system - a password management application built with microservice architecture.
 
-**Verifieringskod**\
-Temporär, numerisk kod som skickas via e-post för att verifiera användarens identitet vid känsliga operationer.
+**Verification Code**\
+Temporary, numeric code sent via email to verify the user's identity during sensitive operations.
 
 **Validation**\
-Process för att kontrollera att indata uppfyller specificerade krav och format innan bearbetning.
+Process for checking that input data meets specified requirements and formats before processing.
 
 **Winston**\
-Loggbibliotek för Node.js som möjliggör strukturerad loggning på olika nivåer och destinationer.
+Logging library for Node.js that enables structured logging at different levels and destinations.
