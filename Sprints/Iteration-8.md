@@ -1,4 +1,4 @@
-**Sprint Backlog v4 – Reflection**
+**Sprint Backlog v7 – Reflection**
 > During the previous Sprint I have started finely polishing my code Complete QA (Quality assurance). Started with a code refactor sorting my code. Furthermore, complete various parts of the documentation and finally started creating a new and more modern design that is intended to be implemented in further updates after week 10.
 >
 > During the week I have also participated in group work and standup.
