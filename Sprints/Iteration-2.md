@@ -20,6 +20,6 @@
 | Introduction to software architecture | Study | [:white_check_mark:](/Testing/Test-report) | 2 | 2 |
 | Standup | Participate/Discuss | [:white_check_mark:](/Testing/Test-report) | 2 | 2 |
 | Group work | Present, backlog, remaining, planning, prepare group presentation | [:white_check_mark:](/Testing/Test-report) | 6 | 6 |
-|  |  | **Sum** | **42** | **36** |
+|  |  | Sum | 42 | 36 |
 |  | Time since previous iteration |  | 55 | 66 |
-|  | **Total time in project** |  | **97** | **102** |
+|  | Total time in project |  | 97 | 102 |
