@@ -29,7 +29,7 @@ title: Testrapport 2 - Iteration 3
 | TC1.3 | OK | NA | NA | OK | NA |
 | TC2.3 | NA | NA | OK | OK | OK |
 
-## Automatiserade tester
+## Automat tester
 
 | Test | Fil | Resultat | Beskrivning |
 |------|-----|----------|-------------|
