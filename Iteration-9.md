@@ -19,8 +19,7 @@
 <td>Continue implementing the new modern design for the application</td>
 <td>
 
-:x: - not completed
-
+:x:
 </td>
 <td>10</td>
 <td></td>
