@@ -2,72 +2,65 @@
 
 |  |  |
 |--|--|
-| Namn | Alexandru Antonescu |
-| Användarnamn | aa227wr |
-| Studieform | Campus |
-| Projektnamn | TimeLock |
-| Tekniker | EJS, Nginx, Node.js, Express, Docker, MongoDB, HTML/CSS |
+| Name | Alexandru Antonescu |
+| Username | aa227wr |
+| Study Form | Campus |
+| Project Name | TimeLock |
+| Technologies | EJS, Nginx, Node.js, Express, Docker, MongoDB, HTML/CSS |
 
-## Bakgrund och problembeskrivning
+## Background and Problem Description
 
-Många användare upplever osäkerhet kring hantering av lösenord och begränsningar med traditionella lösenords hanterare, som ofta saknar tydlig historik hantering och säkra metoder för att komma åt sparade lösenord. Användarna behöver en lösning där de tryggt kan logga in med en unik kod, lagra sina lösenord säkert, samt se historik över ändringar – utan att tidigare lösenord avslöjas. Applikationen ska dessutom vara tillgänglig både på mobil och dator, vilket stärker säkerheten och ökar transparensen.
+Many users experience uncertainty regarding password management and limitations with traditional password managers, which often lack clear history management and secure methods for accessing saved passwords. Users need a solution where they can safely log in with a unique code, store their passwords securely, and view history of changes – without revealing previous passwords. The application should also be accessible on both mobile and desktop devices, which strengthens security and increases transparency.
 
-## Användar/mål-grupper
+## User/Target Groups
 
-Applikationen riktar sig till tre huvudsakliga målgrupper:
+The application targets three main user groups:
 
-Privatpersoner som vill skydda sina digitala konton och slippa oroa sig för lösenords läckor.
+**Private individuals** who want to protect their digital accounts and avoid worrying about password breaches.
 
-Företag och anställda med höga krav på intern datasäkerhet och behov av en tillförlitlig lösenordshantering.
+**Companies and employees** with high requirements for internal data security and need for reliable password management.
 
-Utvecklare och tekniskt kunniga användare som hanterar många lösenord och efterfrågar transparens, historik spårning och hög säkerhetsnivå.
+**Developers and technically knowledgeable users** who manage many passwords and demand transparency, history tracking, and high security levels.
 
-## Marknad
+## Market
 
-Det finns idag flera väletablerade lösenords hanterare på marknaden, t.ex. LastPass, 1Password och Dashlane. Dessa system erbjuder:
+There are currently several well-established password managers on the market, such as LastPass, 1Password, and Dashlane. These systems offer:
+* Good user-friendliness
+* Encrypted storage
+* Integration with browsers and apps
 
-* Bra användarvänlighet
-* Krypterad lagring.
-* Integration med webbläsare och appar.
+But they also have limitations:
+* Lack clear and detailed history of password changes
+* Do not always offer transparency about what is stored and who has access
+* In some cases, developers or the service itself have potential access to sensitive data
 
-Men de har också begränsningar:
+Many users today are forced to document password changes manually, which can lead to mistakes, lack of traceability, and increased security risks.
 
-* Saknar tydlig och detaljerad historik över lösenordsändringar.
-* Erbjuder inte alltid transparens kring vad som lagras och vem som har åtkomst.
-* I vissa fall har utvecklare eller tjänsten själva potentiell åtkomst till känslig data.
+TimeLock positions itself as a complement – and improvement – by putting the user in full control.
 
-Många användare tvingas idag dokumentera lösenords ändringar manuellt, vilket kan leda till misstag, bristande spårbarhet och ökade säkerhetsrisker.
+## Basic Requirements/Properties/Features/Unique Selling Points
 
-TimeLock positionerar sig som ett komplement – och förbättring – genom att sätta användaren i full kontroll.
+TimeLock is designed to meet modern security needs in a way that other password managers do not. The application focuses on integrity, user control, and transparency. Here are the core functions:
 
-## Baskrav/Egenskaper/Features/Unique Selling Points
+**Secure password storage** - All data is stored with end-to-end encryption, which means only the user has access to the content.
+* Passwords are encrypted both during transmission and storage, with strong keys and modern algorithms.
 
-TimeLock är utformad för att möta moderna säkerhetsbehov på ett sätt som andra lösenords hanterare inte gör. Applikationen fokuserar på integritet, användarkontroll och transparens. Här är de centrala funktionerna:
+**History without revealing previous passwords** - Every change to a password is registered with a timestamp, so the user can follow changes over time.
+* Previous passwords are never shown, only information that a password has been changed, when, and for which service.
 
-Säker lösenords lagring - All data lagras med end-to-end-kryptering, vilket innebär att endast användaren har tillgång till innehållet.
+**Two-factor authentication** - The user logs in with both a primary password and a one-time code sent via email.
+* This protects user accounts even when passwords are leaked or guessed.
 
-* Lösenorden är krypterade både vid överföring och lagring, med starka nycklar och moderna algoritmer.
+**No access for developers** - The system is built so that not even the developer or operations manager can decrypt or see the user's stored passwords.
+* This architecture ensures that the user has complete control over their data.
 
-Historik utan att avslöja tidigare lösenord - Varje ändring av ett lösenord registreras med tidsstämpel, så att användaren kan följa förändringar över tid.
+**Platform-independent availability (PWA)** - The application is developed as a Progressive Web App, making it fully functional both in browsers and as an installed app on mobile or desktop.
 
-* Tidigare lösenord visas aldrig, endast information om att ett lösenord har ändrats, när och för vilken tjänst.
+## Technology
 
-Tvåfaktorsautentisering - Användaren loggar in med både ett primärt lösenord och en engångskod skickad via e-post.
-
-* Detta skyddar användarkonton även vid läckta eller gissade lösenord.
-
-Ingen åtkomst för utvecklare - Systemet är byggt så att inte ens utvecklaren eller driftansvarig kan dekryptera eller se användarens olagrade lösenord.
-
-* Denna arkitektur säkerställer att användaren har fullständig kontroll över sin data.
-
-Plattformsoberoende tillgänglighet (PWA) Applikationen utvecklas som en Progressive Web App, vilket gör den fullt fungerande både i webbläsare och som installerad app på mobil eller dator.
-
-## Teknik
-
-Teknikvalet för projektet jag har valt är:
-
-- Frontend: Express med EJS för layout och gränssnitt.
-- Backend: Node.js med Express för hantering av API, autentisering, lösenordshantering och historik.
-- Databashantering: Två MongoDB-databaser separerade via Docker-containrar för säkerhet och modularitet.
-- Server och säkerhet: Nginx som reverse proxy med HTTPS, JWT för säker autentisering, RSA-kryptering och rate-limiting.
-- Mobilanpassning: Utveckling enligt PWA-standarder med HTML/CSS för responsiv design.
+The technology choices for the project I have selected are:
+- **Frontend:** Express with EJS for layout and interface
+- **Backend:** Node.js with Express for handling API, authentication, password management, and history
+- **Database management:** Two MongoDB databases separated via Docker containers for security and modularity
+- **Server and security:** Nginx as reverse proxy with HTTPS, JWT for secure authentication, RSA encryption, and rate-limiting
+- **Mobile adaptation:** Development according to PWA standards with HTML/CSS for responsive design
