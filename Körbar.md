@@ -1,67 +1,59 @@
-# Körbar version av Timelock
+# Runnable Version of Timelock
 
-## Publikt tillgänglig applikation
-
+## Publicly Available Application
 **URL:** https://timelock.se
 
-Applikationen är live och fullt funktionell på ovanstående adress. Alla funktioner som beskrivs i dokumentationen är tillgängliga för testning.
+The application is live and fully functional at the above address. All functions described in the documentation are available for testing.
 
 ---
 
-## Kom igång
+## Getting Started
 
-### Skapa konto
+### Create Account
+You can get started in two ways:
+1. **Register new account:** Use the registration form with your email address
+2. **Google login:** Log in directly with your Google account via OAuth2
 
-Du kan komma igång på två sätt:
-
-1. **Registrera nytt konto:** Använd registreringsformuläret med din e-postadress
-2. **Google-inloggning:** Logga in direkt med ditt Google-konto via OAuth2
-
-Inga fördefinierade testanvändare finns - systemet är designat för att man ska kunna registrera sig själv och utforska funktionaliteten.
+No predefined test users exist - the system is designed for users to register themselves and explore the functionality.
 
 ---
 
-## Funktioner att testa
+## Functions to Test
 
-### Grundfunktioner
+### Basic Functions
+1. **Registration:** Create new account via registration form
+2. **Login:** Log in with your newly registered account
+3. **Google OAuth:** Alternative login with Google account
+4. **Password management:** Create, view, edit and delete saved passwords
 
-1. **Registrering:** Skapa nytt konto via registreringsformuläret
-2. **Inloggning:** Logga in med ditt nyregistrerade konto
-3. **Google OAuth:** Alternativ inloggning med Google-konto
-4. **Lösenordshantering:** Skapa, visa, redigera och ta bort sparade lösenord
-
-### Avancerade funktioner
-
-1. **Lösenordsgenerator:** Generera säkra, slumpmässiga lösenord
-2. **Glömt lösenord:** Testa återställningsfunktionen (mejl skickas till din registrerade adress)
-3. **Verifieringskoder:** E-postverifiering vid känsliga operationer
-4. **Feedback:** Skicka feedback via kontaktformuläret
-5. **Lösenordshistorik:** Se tidigare versioner av sparade lösenord när du redigerar dem
+### Advanced Functions
+1. **Password generator:** Generate secure, random passwords
+2. **Forgot password:** Test the reset function (email is sent to your registered address)
+3. **Verification codes:** Email verification for sensitive operations
+4. **Feedback:** Send feedback via contact form
+5. **Password history:** View previous versions of saved passwords when editing them
 
 ---
 
-## Teknisk information
+## Technical Information
 
 ### Deployment
-
 * **Hosting:** HostUp
-* **Databas:** MongoDB
-* **E-posttjänst:** Gmail SMTP för verifieringsmejl och lösenordsåterställning
-* **SSL:** Aktiverat via TailScale
-* **Mellan Man:** Mellan servern och hostup
+* **Database:** MongoDB
+* **Email service:** Gmail SMTP for verification emails and password reset
+* **SSL:** Activated via TailScale
+* **Middleware:** Between server and HostUp
 
-### Arkitektur i produktion
-
+### Production Architecture
 ![image.png](uploads/d6791e915dd1c6bebfd1b9afc06f3376/image.png){width=415 height=276}
 
-Alla services körs i separata Docker-containers med cloadflare enga fuuntioner for reverse proxy.
+All services run in separate Docker containers with Cloudflare functions for reverse proxy.
 
 ---
 
-## Tips för testning
-
-1. **Använd riktig e-post:** För att testa verifieringsfunktioner och lösenordsåterställning
-2. **Prova båda inloggningsmethoderna:** Både formulärregistrering och Google OAuth
-3. **Testa lösenordsgeneratorn:** För att se hur säkra lösenord skapas automatiskt
-4. **Skapa flera lösenordsinlägg:** För att testa CRUD-funktionaliteten
-5. **Redigera lösenord:** För att se historikfunktionen i aktion
+## Testing Tips
+1. **Use real email:** To test verification functions and password reset
+2. **Try both login methods:** Both form registration and Google OAuth
+3. **Test the password generator:** To see how secure passwords are created automatically
+4. **Create multiple password entries:** To test CRUD functionality
+5. **Edit passwords:** To see the history function in action
