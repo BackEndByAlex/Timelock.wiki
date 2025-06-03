@@ -1,27 +1,27 @@
-**Sprint Backlog v2 – Reflektion**
+**Sprint Backlog v2 – Reflection**
 
-> Föra vecka, påbörjade jag jobba med layouten på min applikation och börjar implementera tidigare krav och börjar få bort olika risker från [Risklistan](https://gitlab.lnu.se/1dv613/student/aa227wr/project/-/wikis/Dokument/Risklista). Börja Implementera manuella tester för de krav jag har implementerat i min applikation. Vidare pluggat vidare på boken samt JTI Docker samt Introduktion till mjukvaruarkitektur och som slut skapade jag en nytt backlog för kommande vecka.
+> Last week, I started working on the layout of my application and began implementing previous requirements and started removing various risks from the [Risk List](https://gitlab.lnu.se/1dv613/student/aa227wr/project/-/wikis/Documents/Risk-list). Started implementing manual tests for the requirements I have implemented in my application. Furthermore, continued studying the book as well as JTI Docker and Introduction to software architecture and finally created a new backlog for the coming week.
 
-[:white_check_mark:](/Testning/Testrapport)- klart
+[:white_check_mark:](/Testing/Test-report) - completed
 
-:x: - icke klart
+:x: - not completed
 
-#### Tidsrapport
+#### Time Report
 
 <table>
 <tr>
-<th align="center">Uppgift</th>
-<th>Krav</th>
-<th>Teststatus</th>
-<th>Skattad tid</th>
-<th>Verklig tid</th>
+<th align="center">Task</th>
+<th>Requirement</th>
+<th>Test Status</th>
+<th>Estimated Time</th>
+<th>Actual Time</th>
 </tr>
 <tr>
-<td align="center">Kapitel 9.25</td>
-<td>Software Evolution och Configuration management</td>
+<td align="center">Chapters 9.25</td>
+<td>Software Evolution and Configuration management</td>
 <td>
 
-[:white_check_mark:](/Testning/Testrapport)
+[:white_check_mark:](/Testing/Test-report)
 </td>
 <td>4</td>
 <td>5</td>
@@ -29,42 +29,42 @@
 <tr>
 <td align="center">
 
-[**Intro till versionshantering**](https://coursepress.lnu.se/kurser/mjukvaruutvecklingsprojekt/vecka4-versionshantering/versionshantering)
+[**Intro to version control**](https://coursepress.lnu.se/kurser/mjukvaruutvecklingsprojekt/vecka4-versionshantering/versionshantering)
 </td>
-<td>Plugga in</td>
+<td>Study</td>
 <td>
 
-[:white_check_mark:](/Testning/Testrapport)
+[:white_check_mark:](/Testing/Test-report)
 </td>
 <td>1</td>
 <td>1</td>
 </tr>
 <tr>
-<td align="center">applikationens arkitektur</td>
-<td>Fortsatt implementation</td>
+<td align="center">Application architecture</td>
+<td>Continued implementation</td>
 <td>
 
-[:white_check_mark:](/Testning/Testrapport)
+[:white_check_mark:](/Testing/Test-report)
 </td>
 <td>2</td>
 <td>2</td>
 </tr>
 <tr>
-<td align="center">testkod</td>
-<td>Implementation av funktioner (features)</td>
+<td align="center">Test code</td>
+<td>Implementation of functions (features)</td>
 <td>
 
-[:white_check_mark:](/Testning/Testrapport)
+[:white_check_mark:](/Testing/Test-report)
 </td>
 <td>3</td>
 <td>4</td>
 </tr>
 <tr>
-<td align="center">ny sprint backlog</td>
-<td>vecka 4</td>
+<td align="center">New sprint backlog</td>
+<td>week 4</td>
 <td>
 
-[:white_check_mark:](/Testning/Testrapport)
+[:white_check_mark:](/Testing/Test-report)
 </td>
 <td>1</td>
 <td>1</td>
@@ -72,12 +72,12 @@
 <tr>
 <td align="center">
 
-[ product backlog](https://gitlab.lnu.se/1dv613/student/aa227wr/project/-/wikis/Product-backlog)
+[Product backlog](https://gitlab.lnu.se/1dv613/student/aa227wr/project/-/wikis/Product-backlog)
 </td>
-<td>Kontinuera</td>
+<td>Continue</td>
 <td>
 
-[:white_check_mark:](/Testning/Testrapport)
+[:white_check_mark:](/Testing/Test-report)
 </td>
 <td>1</td>
 <td>1</td>
@@ -85,12 +85,12 @@
 <tr>
 <td align="center">
 
-[testspecifikation](https://gitlab.lnu.se/1dv613/student/aa227wr/project/-/wikis/Testning/Testspecifikation)
+[Test specification](https://gitlab.lnu.se/1dv613/student/aa227wr/project/-/wikis/Testing/Test-specification)
 </td>
-<td>Kontinuera</td>
+<td>Continue</td>
 <td>
 
-[:white_check_mark:](/Testning/Testrapport)
+[:white_check_mark:](/Testing/Test-report)
 </td>
 <td>1</td>
 <td>2</td>
@@ -98,12 +98,12 @@
 <tr>
 <td align="center">
 
-[TestRapport 2 - iteration 3](https://gitlab.lnu.se/1dv613/student/aa227wr/project/-/wikis/Testning/Testrapport-2---Iteration-3)
+[Test Report 2 - iteration 3](https://gitlab.lnu.se/1dv613/student/aa227wr/project/-/wikis/Testing/Test-report-2---Iteration-3)
 </td>
-<td>skapa, implemetera testspecifikation</td>
+<td>create, implement test specification</td>
 <td>
 
-[:white_check_mark:](/Testning/Testrapport)
+[:white_check_mark:](/Testing/Test-report)
 </td>
 <td>2</td>
 <td>2</td>
@@ -111,99 +111,99 @@
 <tr>
 <td align="center">
 
-Testa [TC1.3](https://gitlab.lnu.se/1dv613/student/aa227wr/project/-/wikis/Testning/Testspecifikation)
+Test [TC1.3](https://gitlab.lnu.se/1dv613/student/aa227wr/project/-/wikis/Testing/Test-specification)
 </td>
-<td>implementera och testa</td>
+<td>implement and test</td>
 <td>
 
-[:white_check_mark:](/Testning/Testrapport)
+[:white_check_mark:](/Testing/Test-report)
 </td>
 <td>1</td>
 <td>1</td>
 </tr>
 <tr>
-<td align="center">Programmera</td>
-<td>Implementera en log in page med redirect till dashboard</td>
+<td align="center">Programming</td>
+<td>Implement a login page with redirect to dashboard</td>
 <td>
 
-[:white_check_mark:](/Testning/Testrapport)
+[:white_check_mark:](/Testing/Test-report)
 </td>
 <td>2</td>
 <td>2</td>
 </tr>
 <tr>
-<td align="center">Programmera</td>
-<td>Implementera en automat test som kolla att inloggningen med google och skapande av konto samt inlogning fungera på server.</td>
+<td align="center">Programming</td>
+<td>Implement an automatic test that checks that login with Google and account creation as well as login works on server.</td>
 <td>
 
-[:white_check_mark:](/Testning/Testrapport)
+[:white_check_mark:](/Testing/Test-report)
 </td>
 <td>4</td>
 <td>6</td>
 </tr>
 <tr>
-<td align="center">Programmera</td>
-<td>forsätter på design för inloggning register och dashboard sidan.</td>
+<td align="center">Programming</td>
+<td>continue on design for login register and dashboard page.</td>
 <td>
 
-[:white_check_mark:](/Testning/Testrapport)
+[:white_check_mark:](/Testing/Test-report)
 </td>
 <td>3</td>
 <td>3</td>
 </tr>
 <tr>
-<td align="center">Programmera</td>
-<td>Koppla upp en ut loggning knapp</td>
+<td align="center">Programming</td>
+<td>Connect a logout button</td>
 <td>
 
-[:white_check_mark:](/Testning/Testrapport)
+[:white_check_mark:](/Testing/Test-report)
 </td>
 <td>4</td>
 <td>4</td>
 </tr>
 <tr>
-<td align="center">Programmera</td>
-<td>Skapa en dashboard knap att kunna skapa/generera lösenord och spara lösenord, samt en input fält där man skriver sin kod från email.</td>
+<td align="center">Programming</td>
+<td>Create a dashboard button to be able to create/generate passwords and save passwords, as well as an input field where you write your code from email.</td>
 <td>
 
-[:white_check_mark:](/Testning/Testrapport)-delvis
+[:white_check_mark:](/Testing/Test-report)-partially
 
-generera lösenord inte implementerat
+generate password not implemented
 </td>
 <td>3</td>
 <td>3</td>
 </tr>
 <tr>
-<td align="center">Programmera</td>
-<td>Efter man har inloogat och man har kommit in i dashboard användaren ska få en unik kod som han implementera i input fälten för att kunna komma åt sina lösenord.</td>
+<td align="center">Programming</td>
+<td>After logging in and entering the dashboard, the user should receive a unique code that they implement in the input fields to be able to access their passwords.</td>
 <td>
 
-[:white_check_mark:](/Testning/Testrapport)
+[:white_check_mark:](/Testing/Test-report)
 </td>
 <td>2</td>
 <td>4</td>
 </tr>
 <tr>
 <td align="center">Standup</td>
-<td>Delta/Diskutera</td>
+<td>Participate/Discuss</td>
 <td>
 
-[:white_check_mark:](/Testning/Testrapport)
+[:white_check_mark:](/Testing/Test-report)
 </td>
 <td>2</td>
 <td>2</td>
 </tr>
 <tr>
-<td>Grupparbete Presentera</td>
+<td>Group work Present</td>
 <td>
 
-* Demonstrera en implementerad och testad applikation till varandra, visa en testrapport.
-* Planera för grupppresentationen kommande vecka
-* Besvara veckans examinationsfrågor (kommer på grupparbetet)
+* Demonstrate an implemented and tested application to each other, show a test report.
+* Plan for the group presentation next week
+* Answer this week's examination questions (comes at group work)
 </td>
 <td>
 
-[:white_check_mark:](/Testning/Testrapport)
+[:white_check_mark:](/Testing/Test-report)
 </td>
 <td>6</td>
 <td>6</td>
@@ -215,15 +215,15 @@ generera lösenord inte implementerat
 <td>
 
 </td>
-<td>Summa</td>
-<td>42</td>
-<td>49</td>
+<td>**Sum**</td>
+<td>**42**</td>
+<td>**49**</td>
 </tr>
 <tr>
 <td align="center">
 
 </td>
-<td>Tid sedan föregående iteration</td>
+<td>Time since previous iteration</td>
 <td>
 
 </td>
@@ -234,12 +234,11 @@ generera lösenord inte implementerat
 <td align="center">
 
 </td>
-<td>Tid totalt i projektet</td>
+<td>**Total time in project**</td>
 <td>
 
 </td>
-<td>139</td>
-<td>151</td>
+<td>**139**</td>
+<td>**151**</td>
 </tr>
 </table>
-
