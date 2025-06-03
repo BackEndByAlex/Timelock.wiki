@@ -4,22 +4,22 @@
 
 #### Dokumentation
 
-- [Projektvision](/Dokument/Projektvision)
-- [Arkitektur och systemdesgin](/Dokument/Arkitektur)
-- [Kravspecifikation](Dokument/Kravspecifikation)
-- [Projektplan](/Dokument/Projektplan)
-- [Risklista](/Dokument/Risklista)
-- [Ordlista](/Dokument/Ordlista)
+- [Projektvision](https://github.com/BackEndByAlex/Timelock/wiki/Projektvision)
+- [Arkitektur och systemdesgin](https://github.com/BackEndByAlex/Timelock/wiki/Arkitektur)
+- [Kravspecifikation](https://github.com/BackEndByAlex/Timelock/wiki/Kravspecifikation)
+- [Projektplan](https://github.com/BackEndByAlex/Timelock/wiki/Projektplan)
+- [Risklista](https://github.com/BackEndByAlex/Timelock/wiki/Risklista)
+- [Ordlista](https://github.com/BackEndByAlex/Timelock/wiki/Ordlista)
 
 #### Testning
 
-- [Testspecifikation](Testning/Testspecifikation)
-- [Testrapport 1 - Iteration 2](https://gitlab.lnu.se/1dv613/student/aa227wr/project/-/wikis/Testning/Testrapport-1)
-- [Testrapport 2 - Iteration 3](https://gitlab.lnu.se/1dv613/student/aa227wr/project/-/wikis/Testning/Testrapport-2---Iteration-3)
-- [Testrapport 3 - Iteration 4](https://gitlab.lnu.se/1dv613/student/aa227wr/project/-/wikis/Testning/Testrapport-3---Iteration-4)
-- [Testrapport 4 - Iteration 5](https://gitlab.lnu.se/1dv613/student/aa227wr/project/-/wikis/Testning/Testrapport-4-Iteration-5)
-- [Testrapport 5 - Iteration 6](https://gitlab.lnu.se/1dv613/student/aa227wr/project/-/wikis/Testning/Testrapport-5---Iteration-6)
-- [Testrapport 6 - Iteration 7](https://gitlab.lnu.se/1dv613/student/aa227wr/project/-/wikis/Testning/Testrapport-6---Iteration-7)
+- [Testspecifikation](https://github.com/BackEndByAlex/Timelock/wiki/Testspecifikation)
+- [Testrapport 1 - Iteration 2](https://github.com/BackEndByAlex/Timelock/wiki/Testrapport-1)
+- [Testrapport 2 - Iteration 3](https://github.com/BackEndByAlex/Timelock/wiki/Testrapport-2---Iteration-3)
+- [Testrapport 3 - Iteration 4](https://github.com/BackEndByAlex/Timelock/wiki/Testrapport-3---Iteration-4)
+- [Testrapport 4 - Iteration 5](https://github.com/BackEndByAlex/Timelock/wiki/Testrapport-4-Iteration-5)
+- [Testrapport 5 - Iteration 6](https://github.com/BackEndByAlex/Timelock/wiki/Testrapport-5---Iteration-6)
+- [Testrapport 6 - Iteration 7](https://github.com/BackEndByAlex/Timelock/wiki/Testrapport-6---Iteration-7)
 - [Testrapport 7 - Iteration 8](https://github.com/BackEndByAlex/Timelock/wiki/Testrapport-7---Iteration-8)
 
 #### Sprint Backlogs
@@ -36,5 +36,5 @@
 
 ### Applikationen
 
-- [Källkod](K%C3%A4llkod)
-- [Körbar version av applikationen](K%C3%B6rbar)
+- [Källkod](https://github.com/BackEndByAlex/Timelock/wiki/Källkod)
+- [Körbar version av applikationen](https://github.com/BackEndByAlex/Timelock/wiki/Körbar)
