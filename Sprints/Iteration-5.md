@@ -211,9 +211,9 @@ User is or is not **Verified**
 <td>
 
 </td>
-<td>**Sum**</td>
-<td>**43**</td>
-<td>**42**</td>
+<td>Sum</td>
+<td>43</td>
+<td>42</td>
 </tr>
 <tr>
 <td align="center">
@@ -230,11 +230,11 @@ User is or is not **Verified**
 <td align="center">
 
 </td>
-<td>**Total time in project**</td>
+<td>Total time in project</td>
 <td>
 
 </td>
-<td>**224**</td>
-<td>**242**</td>
+<td>224</td>
+<td>242</td>
 </tr>
 </table>
