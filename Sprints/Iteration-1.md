@@ -1,5 +1,7 @@
 [:white_check_mark:](/Testing/Test-report) - completed
 
+:x: - not completed
+
 #### Time Report
 | Task | Requirement | Test Status | Estimated Time | Actual Time |
 |:----:|-------------|-------------|----------------|-------------|
