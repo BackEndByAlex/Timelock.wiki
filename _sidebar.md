@@ -12,7 +12,6 @@
 
 #### Testning
 
-- [Testspecifikation](https://github.com/BackEndByAlex/Timelock/wiki/Testspecifikation)
 - [Testrapport 1 - Iteration 2](https://github.com/BackEndByAlex/Timelock/wiki/Testrapport-1)
 - [Testrapport 2 - Iteration 3](https://github.com/BackEndByAlex/Timelock/wiki/Testrapport-2---Iteration-3)
 - [Testrapport 3 - Iteration 4](https://github.com/BackEndByAlex/Timelock/wiki/Testrapport-3---Iteration-4)
