@@ -1,36 +1,22 @@
-> En iterationsplan (sprint backlog) är en detaljerad plan för en iteration; i detta fall en vecka. Den upprättas med utgångspunkt från t.ex. risklistan, kravspecifikation, vision, testrapport och återkoppling från kund/slutanvändare. Denna plan uppdateras och skattas kontinuerligt under iterationen/sprinten. En grafisk status (burndown chart) kan göras om det tillför någon intressant information. Då iterationsplanen och framför allt tidsskattningar och ”burndown chart” skall hållas uppdaterade kontinuerligt så är det ganska smidigt att antingen dela iterationsplanen i två dokument (ett för text och ett kalkylark) eller bara ha det i ett kalkylark. Att klara av att rapportera sin tid är ett obligatoriskt moment i kursen. Rapporter i efterhand godkännes ej! Slarva inte med detta!!
->
-> Din sprint backlog bör innehålla:
->
-> * Analys av föregående iteration; en kort text kring vad som gick bra och vad som inte gick så bra.
-> * Tidsrapport – skattad vs. verklig tid för varje mål, totalt arbetad tid i iterationen och projektet. _I denna kurs ska du rapportera **all** tid du lägger på projektet. Detta inkluderar teoriinläsning, dokumentation med mera._
-> * Mål för iterationen i form av nedbrutna och tidsskattade krav från kravspecifikationen.
-> * ”Burndown chart” – ej obligatoriskt
->
-> ### Enkelt exempel
+**Sprint backlog w4** **Analysis of previous iteration.** You can now make posts in the blog and the text in these can be formatted. However, it took a little longer than expected (especially the validation) and therefore the functionality for likes has been moved forward to this week. Also had some problems getting the delivery to work to the production environment, but it turned out to be a database password that was wrong, so I will now implement an environment variable on the production server and on the local server.
 
-**Sprint backlog v4** **Analys av föregående iteration.** Man kan nu göra inlägg i bloggen och texten i dessa kan formateras. Dock tog det lite längre tid än förväntat (framförallt valideringen) och därför har funktionaliteten för likes flyttats fram till denna vecka. Hade även lite problem med att få leveransen att fungera till driftsmiljön, men det visade sig vara ett lösenord till databasen som var fel, så jag ska nu implementera en miljövariabel på produktionsservern och på den lokala servern.
+[:white_check_mark:](/Testing/Test-report) - completed
+:x: - not completed
 
-[:white_check_mark:](/Testning/Testrapport)- klart
-
-:x: - icke klart
-
-#### Tidsrapport
-
-| Uppgift | Krav | Teststatus | Skattad tid | Verklig tid |
-|:-------:|------|------------|-------------|-------------|
-| Läs om Kravhantering  | Lyssnar/läsa genom presentationen | [:white_check_mark:](/Testning/Testrapport) | 3 | 3 |
-| Implementationen  | i form av en prototyp eller Figma sketch | [:white_check_mark:](/Testning/Testrapport) | 3 | 3 |
-| Läs om Testing | Kolla på videos | [:white_check_mark:](/Testning/Testrapport) | 2 | 2 |
-| Läs Kapitel 4, 8, 23 i kurslitteraturen. Krav, testning och agil planering. | Plugga | [:white_check_mark:](/Testning/Testrapport) | 16 | 14 |
-| Visionen ska färdigställas  | färdigställas  | [:white_check_mark:](/Testning/Testrapport) | 3 | 3 |
-| Börja utforma risklista | utforma | [:white_check_mark:](/Testning/Testrapport) | 2 | 2 |
-| sprint backlog för nästa iterationen | vecka 2 interation | [:white_check_mark:](/Testning/Testrapport) | 1 | 2 |
-| Product Backlog | Skapa Krav | [:white_check_mark:](/Testning/Testrapport) | 1 | 1 |
-| Standup | Delta/Diskutera | [:white_check_mark:](/Testning/Testrapport) | 2 | 2 |
-| Grupparbete | Presentera, backlog, kvar, planering, förbereda grupppresentation, | [:white_check_mark:](/Testning/Testrapport) | 5 | 5 |
-| Kod struktur | Skappa mappar och file för varje applikation frontend/backend | [:white_check_mark:](/Testning/Testrapport) | 2 | 2 |
-|  |  | Summa | 40 | 39 |
-|  | Tid sedan föregående iteration |  | 15 | 27 |
-|  | Tid totalt i projektet |  | 55 | 66 |
-
+#### Time Report
+| Task | Requirement | Test Status | Estimated Time | Actual Time |
+|:----:|-------------|-------------|----------------|-------------|
+| Read about Requirements Management | Listen/read through the presentation | [:white_check_mark:](/Testing/Test-report) | 3 | 3 |
+| Implementation | in the form of a prototype or Figma sketch | [:white_check_mark:](/Testing/Test-report) | 3 | 3 |
+| Read about Testing | Watch videos | [:white_check_mark:](/Testing/Test-report) | 2 | 2 |
+| Read Chapters 4, 8, 23 in course literature. Requirements, testing and agile planning. | Study | [:white_check_mark:](/Testing/Test-report) | 16 | 14 |
+| The vision should be completed | complete | [:white_check_mark:](/Testing/Test-report) | 3 | 3 |
+| Start formulating risk list | formulate | [:white_check_mark:](/Testing/Test-report) | 2 | 2 |
+| Sprint backlog for next iteration | week 2 iteration | [:white_check_mark:](/Testing/Test-report) | 1 | 2 |
+| Product Backlog | Create Requirements | [:white_check_mark:](/Testing/Test-report) | 1 | 1 |
+| Standup | Participate/Discuss | [:white_check_mark:](/Testing/Test-report) | 2 | 2 |
+| Group work | Present, backlog, remaining, planning, prepare group presentation | [:white_check_mark:](/Testing/Test-report) | 5 | 5 |
+| Code structure | Create folders and files for each application frontend/backend | [:white_check_mark:](/Testing/Test-report) | 2 | 2 |
+|  |  | **Sum** | **40** | **39** |
+|  | Time since previous iteration |  | 15 | 27 |
+|  | **Total time in project** |  | **55** | **66** |
