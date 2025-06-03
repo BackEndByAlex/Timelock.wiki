@@ -1,29 +1,31 @@
-**Manuell testning** används för att:
+# Test Specification (Continued)
 
-* Validera att centrala autentiseringsflöden fungerar korrekt i ett verkligt användarscenario.
-* Identifiera avvikelser i användargränssnittets beteende och sessionshantering.
+**Manual testing** is used to:
 
-**Automatiserade tester** kompletterar den manuella testningen genom att:
+* Validate that central authentication flows work correctly in a real user scenario.
+* Identify deviations in user interface behavior and session management.
 
-* Systematiskt verifiera åtkomstkontroller vid autentisering.
-* Säkerställa att endast behöriga användare ges åtkomst, medan obehöriga effektivt blockeras.
-* Testa kritiska säkerhetsfunktioner över tid och vid kodförändringar.
+**Automated tests** complement manual testing by:
 
-**Start Configuration: (Om man starta applikationen lokalt)**
+* Systematically verifying access controls during authentication.
+* Ensuring that only authorized users are granted access, while unauthorized users are effectively blocked.
+* Testing critical security functions over time and during code changes.
 
-Frotend-app (Server):
+**Start Configuration: (When starting the application locally)**
 
-* I terminalet start vi applikationen genom att skriva `npm Start` eller `npm run dev` sripten.
+Frontend-app (Server):
 
-Auth-service (Server) och Password-service (Server):
+* In the terminal, we start the application by typing `npm start` or `npm run dev` scripts.
 
-* Vi börjar med att start databasen genom att skriva i terminalen `docker start authdb` sedan `docker start passworddb `
+Auth-service (Server) and Password-service (Server):
 
-  **Typs!** Jag har använd lokalt, docker desktop, innan man startar `docker start ...` öpnna docker desktop applikationenn därefter använd comandon till att start databaserna.
-* Vidare som tidigare skriver man
-* `npm Start` eller `npm run dev` sripten.
+* We start by starting the database by typing in the terminal `docker start authdb` then `docker start passworddb`
 
-**Komma åt websidan online:** https://cscloud7-142.lnu.se/TimeLock/
+ **Tip!** I have used locally, docker desktop, before starting `docker start ...` open docker desktop application then use the commands to start the databases.
+* Furthermore, as before, type
+* `npm start` or `npm run dev` scripts.
+
+**Access the website online:** https://cscloud7-142.lnu.se/TimeLock/
 
 # Test Cases
 
@@ -97,7 +99,6 @@ Auth-service (Server) och Password-service (Server):
 
 ### TC3.1 – Secure Code Generation (automatic test)
 
-\
 **Goal:** Generate a six-digit code during registration.\
 **Actor:** New user
 
@@ -205,7 +206,7 @@ _Automatic test:_ generateCode.test.js
 
 **Expected Result:**
 
-* Generic message: "Fel vid inloggning. Kontrollera dina uppgifter."
+* Generic message: "Login error. Check your credentials."
 
 ### TC1.7 – Incorrect Login Data Shows Error Message
 
@@ -238,7 +239,7 @@ _Automatic test:_ generateCode.test.js
 
 **Expected Result:**
 
-* Message: "Inloggning lyckades! En verifieringskod har skickats till din e-post." is displayed.
+* Message: "Login successful! A verification code has been sent to your email." is displayed.
 
 _Automatic test:_ dashboard.test.js
 
@@ -256,7 +257,7 @@ _Automatic test:_ dashboard.test.js
 
 **Expected Result:**
 
-* Message: "You are logged in with Google! En verifieringskod har skickats till din e-post." is displayed.
+* Message: "You are logged in with Google! A verification code has been sent to your email." is displayed.
 
 ### TC2.3 – Redirect from Dashboard without Login
 
