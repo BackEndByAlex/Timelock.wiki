@@ -1,65 +1,56 @@
-## Källkodsdokumentation för Timelock
+## Source Code Documentation for Timelock
 
-### Kodstandard och arkitektur
+### Code Standards and Architecture
 
-**Mikroservicearkitektur med konsekvent struktur:**
-
-* Alla tre services (frontend, auth-service, password-service) följer samma strukturella mönster med separata `controllers/`, `routes/`, `services/` och `config/` mappar
-* Enhetlig namngivning: camelCase för JavaScript-funktioner, kebab-case för URL-endpoints
-* Konsekvent användning av ESLint (Airbnb-regler) och Prettier för kodformatering
+**Microservice architecture with consistent structure:**
+* All three services (frontend, auth-service, password-service) follow the same structural pattern with separate `controllers/`, `routes/`, `services/` and `config/` folders
+* Unified naming convention: camelCase for JavaScript functions, kebab-case for URL endpoints
+* Consistent use of ESLint (Airbnb rules) and Prettier for code formatting
 
 **Separation of Concerns:**
+* Frontend handles only presentation and user interaction
+* Auth-service is responsible for user authentication, verification codes and feedback
+* Password-service handles secure password storage with encryption and history
 
-* Frontend hanterar endast presentation och användarinteraktion
-* Auth-service ansvarar för användarautentisering, verifieringskoder och feedback
-* Password-service hanterar säker lösenordslagring med kryptering och historik
+### Code Quality Principles Implemented
 
-### Kodkvalitetsprinciper som implementerats
+**Avoiding bad practices:**
+* No global variables - all configuration is handled via environment variables
+* Constants defined in separate config files instead of hard-coding
 
-**Undvikande av dåliga praktiker:**
+**DRY principle (Don't Repeat Yourself):**
+* Common JWT handling in `lib/JsonWebToken.js`
+* Reusable email service for all types of mailings
+* Centralized error handling via middleware
 
-* Inga globala variabler - all konfiguration hanteras via miljövariabler
-* Konstanter definieras i separata config-filer istället för hårdkodning
+### Security Aspects in Code
 
-**DRY-princip (Don't Repeat Yourself):**
+**Authentication and authorization:**
+* JWT-based authentication with middleware protection
+* CSRF protection in frontend
+* Rate limiting for sensitive endpoints
 
-* Gemensam JWT-hantering i `lib/JsonWebToken.js`
-* Återanvändbar email-service för alla typer av utskick
-* Centraliserad felhantering via middleware
+**Data management:**
+* Password encryption with bcrypt
+* Encrypted password entries in password-service
+* Input data validation on both client and server side
 
-### Säkerhetsaspekter i koden
+### Testability and Maintainability
 
-**Autentisering och auktorisering:**
+**Test structure:**
+* Unit tests with Vitest for all services
+* Separate test files per functionality
+* Mock objects for database and API calls
+* Manual tests for view maintenance
 
-* JWT-baserad autentisering med middleware-skydd
-* CSRF-skydd i frontend
-* Hastighetsbegränsning för känsliga endpoints
+**Logging and debugging:**
+* Winston for application logs
+* Morgan for HTTP request logging
+* Structured error handling with descriptive error messages
 
-**Datahantering:**
+### Future Maintainability
 
-* Lösenordskryptering med bcrypt
-* Krypterade lösenordsinlägg i password-service
-* Validering av input-data på både klient- och serversida
-
-### Testbarhet och underhållbarhet
-
-**Teststruktur:**
-
-* Enhetstester med Vitest för alla services
-* Separata testfiler per funktionalitet
-* Mock-objekt för databas- och API-anrop
-* Manuela tester för vy underhållning
-
-**Loggning och debugging:**
-
-* Winston för applikationsloggar
-* Morgan för HTTP-request-loggning
-* Strukturerad felhantering med beskrivande felmeddelanden
-
-### Framtida underhållbarhet
-
-**Skalbarhet:**
-
-* Mikroservice-arkitektur möjliggör oberoende skalning
-* Databas-abstraktion via Mongoose för enkel databasmigrering
-* Modulär frontend-struktur för enkel feature-tillägg
+**Scalability:**
+* Microservice architecture enables independent scaling
+* Database abstraction via Mongoose for easy database migration
+* Modular frontend structure for easy feature addition
