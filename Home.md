@@ -22,7 +22,7 @@ Timelock solves the problem of securely managing and storing passwords by offeri
 ---
 
 ## System Architecture
-[image.png](uploads/fc77f643bcdfc0b39a91002f99526121/image.png)
+![image.png](uploads/fc77f643bcdfc0b39a91002f99526121/image.png)
 
 ---
 
