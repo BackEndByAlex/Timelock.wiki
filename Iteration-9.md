@@ -56,7 +56,7 @@
 <tr>
 <td align="center">
 </td>
-<td>**Total time in project**</td>
+<td>Total time in project</td>
 <td>
 </td>
 <td>357</td>
