@@ -1,26 +1,25 @@
-> En iterationsplan (sprint backlog) är en detaljerad plan för en iteration; i detta fall en vecka. Den upprättas med utgångspunkt från t.ex. risklistan, kravspecifikation, vision, testrapport och återkoppling från kund/slutanvändare. Denna plan uppdateras och skattas kontinuerligt under iterationen/sprinten. En grafisk status (burndown chart) kan göras om det tillför någon intressant information. Då iterationsplanen och framför allt tidsskattningar och ”burndown chart” skall hållas uppdaterade kontinuerligt så är det ganska smidigt att antingen dela iterationsplanen i två dokument (ett för text och ett kalkylark) eller bara ha det i ett kalkylark. Att klara av att rapportera sin tid är ett obligatoriskt moment i kursen. Rapporter i efterhand godkännes ej! Slarva inte med detta!!
+# Sprint Backlog Template
+
+> An iteration plan (sprint backlog) is a detailed plan for an iteration; in this case one week. It is established based on, for example, the risk list, requirements specification, vision, test report and feedback from customer/end users. This plan is updated and estimated continuously during the iteration/sprint. A graphical status (burndown chart) can be made if it adds any interesting information. Since the iteration plan and especially time estimates and "burndown chart" should be kept updated continuously, it is quite convenient to either divide the iteration plan into two documents (one for text and one spreadsheet) or just have it in a spreadsheet. Being able to report your time is a mandatory element in the course. Reports in retrospect are not approved! Don't neglect this!!
 >
-> Din sprint backlog bör innehålla:
+> Your sprint backlog should contain:
 >
-> * Analys av föregående iteration; en kort text kring vad som gick bra och vad som inte gick så bra.
-> * Tidsrapport – skattad vs. verklig tid för varje mål, totalt arbetad tid i iterationen och projektet. _I denna kurs ska du rapportera **all** tid du lägger på projektet. Detta inkluderar teoriinläsning, dokumentation med mera._
-> * Mål för iterationen i form av nedbrutna och tidsskattade krav från kravspecifikationen.
-> * ”Burndown chart” – ej obligatoriskt
+> * Analysis of previous iteration; a short text about what went well and what didn't go so well.
+> * Time report – estimated vs. actual time for each goal, total time worked in the iteration and project. In this course you should report *all* time you spend on the project. This includes theory reading, documentation and more.
+> * Goals for the iteration in the form of broken down and time-estimated requirements from the requirements specification.
+> * "Burndown chart" – not mandatory
 >
-> ### Enkelt exempel
+> ### Simple Example
+**Sprint backlog w4** **Analysis of previous iteration.** You can now make posts in the blog and the text in these can be formatted. However, it took a little longer than expected (especially the validation) and therefore the functionality for likes has been moved forward to this week. Also had some problems getting the delivery to work to the production environment, but it turned out to be a database password that was wrong, so I will now implement an environment variable on the production server and on the local server.
 
-**Sprint backlog v4** **Analys av föregående iteration.** Man kan nu göra inlägg i bloggen och texten i dessa kan formateras. Dock tog det lite längre tid än förväntat (framförallt valideringen) och därför har funktionaliteten för likes flyttats fram till denna vecka. Hade även lite problem med att få leveransen att fungera till driftsmiljön, men det visade sig vara ett lösenord till databasen som var fel, så jag ska nu implementera en miljövariabel på produktionsservern och på den lokala servern.
-
-#### Tidsrapport
-
-| Uppgift | Krav | Teststatus | Skattad tid | Verklig tid |
-|:-------:|------|------------|-------------|-------------|
-| Delta vid kursintroduktion |  | [:white_check_mark:](/Testning/Testrapport) | 2 | 2 |
-| Läsa Kapitel 1,2,3 | Skapa Sammanfattning | [:white_check_mark:](/Testning/Testrapport) | 6 | 16 |
-| Läs minst tre gamla [**post mortems**](https://gitlab.lnu.se/1dv613/content/post-mortem) |  fundera över vad de gjorde bra och dåligt | [:white_check_mark:](/Testning/Testrapport) | 2 | 3 |
-| Skriv Projektsvision in i Wikin | skapa en Vision över min Projekt | :white_check_mark: | 2 | 2 |
-| Grupparbete | Går genom Vision, Tenta frågor | :white_check_mark: | 3 | 4 |
-|  |  | Summa | 15 | 27 |
-|  | Tid sedan föregående iteration |  | 0 | 0 |
-|  | Tid totalt i projektet |  | 15 | 27 |
-
+#### Time Report
+| Task | Requirement | Test Status | Estimated Time | Actual Time |
+|:----:|-------------|-------------|----------------|-------------|
+| Participate in course introduction |  | [:white_check_mark:](/Testing/Test-report) | 2 | 2 |
+| Read Chapters 1,2,3 | Create Summary | [:white_check_mark:](/Testing/Test-report) | 6 | 16 |
+| Read at least three old [**post mortems**](https://gitlab.lnu.se/1dv613/content/post-mortem) | reflect on what they did well and poorly | [:white_check_mark:](/Testing/Test-report) | 2 | 3 |
+| Write Project Vision in the Wiki | create a Vision for my Project | :white_check_mark: | 2 | 2 |
+| Group work | Go through Vision, Exam questions | :white_check_mark: | 3 | 4 |
+|  |  | **Sum** | **15** | **27** |
+|  | Time since previous iteration |  | 0 | 0 |
+|  | **Total time in project** |  | **15** | **27** |
