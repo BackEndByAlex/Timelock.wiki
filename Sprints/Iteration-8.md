@@ -4,6 +4,7 @@
 > During the week I have also participated in group work and standup.
 
 [:white_check_mark:](/Testing/Test-report) - completed
+
 :x: - not completed
 
 #### Time Report
