@@ -191,9 +191,9 @@ A separate page where the user can choose between different options (Read, Updat
 <td>
 
 </td>
-<td>**Sum**</td>
-<td>**44**</td>
-<td>**42**</td>
+<td>Sum</td>
+<td>44</td>
+<td>42</td>
 </tr>
 <tr>
 <td align="center">
@@ -210,11 +210,11 @@ A separate page where the user can choose between different options (Read, Updat
 <td align="center">
 
 </td>
-<td>**Total time in project**</td>
+<td>Total time in project</td>
 <td>
 
 </td>
-<td>**268**</td>
-<td>**284**</td>
+<td>268</td>
+<td>284</td>
 </tr>
 </table>
